@@ -1,0 +1,36 @@
+{
+  "node": {
+    "00660e622b6b9bc1b23899a92ce29c22e4117c002f": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/page.tsx [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "filename": "src/app/page.tsx",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    },
+    "0076590a4aa4d52477fd970008570ae5b2832b9805": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/page.tsx [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "filename": "src/app/page.tsx",
+      "exportedName": "$$RSC_SERVER_ACTION_2"
+    },
+    "00fcefe14e864af6e9152bd341c02ad21ee476799a": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/page.tsx [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "filename": "src/app/page.tsx",
+      "exportedName": "$$RSC_SERVER_ACTION_1"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "RbY86GS/Arwg0usUjehhtQuwyaHmREA/SCgdCfHUZOU="
+}

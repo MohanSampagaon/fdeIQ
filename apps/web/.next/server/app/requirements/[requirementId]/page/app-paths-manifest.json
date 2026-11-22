@@ -1,0 +1,3 @@
+{
+  "/requirements/[requirementId]/page": "app/requirements/[requirementId]/page.js"
+}

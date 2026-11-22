@@ -1,0 +1,23 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/audit/page": "/admin/audit",
+  "/admin/taxonomy/page": "/admin/taxonomy",
+  "/api/auth/[...nextauth]/route": "/api/auth/[...nextauth]",
+  "/api/discovery/engineers/route": "/api/discovery/engineers",
+  "/api/requirements/[orgId]/[requirementId]/attachments/[attachmentId]/route": "/api/requirements/[orgId]/[requirementId]/attachments/[attachmentId]",
+  "/api/requirements/[orgId]/[requirementId]/next/route": "/api/requirements/[orgId]/[requirementId]/next",
+  "/api/verification-evidence/[userId]/[track]/route": "/api/verification-evidence/[userId]/[track]",
+  "/engineers/page": "/engineers",
+  "/experts/requirements/[requirementId]/page": "/experts/requirements/[requirementId]",
+  "/experts/requirements/page": "/experts/requirements",
+  "/experts/verifications/page": "/experts/verifications",
+  "/invite/[token]/page": "/invite/[token]",
+  "/onboarding/page": "/onboarding",
+  "/page": "/",
+  "/profile/page": "/profile",
+  "/requirements/[requirementId]/page": "/requirements/[requirementId]",
+  "/requirements/page": "/requirements",
+  "/settings/page": "/settings",
+  "/workspace/[role]/page": "/workspace/[role]"
+}

@@ -1,0 +1,70 @@
+{
+  "realm": "fdiq",
+  "enabled": true,
+  "displayName": "FDIQ Local Development",
+  "registrationAllowed": true,
+  "verifyEmail": true,
+  "resetPasswordAllowed": true,
+  "loginWithEmailAllowed": true,
+  "defaultRoles": ["customer"],
+  "smtpServer": {
+    "host": "mailpit",
+    "port": "1025",
+    "from": "noreply@fdiq.local",
+    "auth": "false",
+    "ssl": "false",
+    "starttls": "false"
+  },
+  "roles": {
+    "realm": [
+      {"name": "customer"},
+      {"name": "fde"},
+      {"name": "expert"},
+      {"name": "admin"}
+    ]
+  },
+  "clientScopes": [
+    {
+      "name": "fdiq-api",
+      "description": "Audience claim for the FDIQ API",
+      "protocol": "openid-connect",
+      "attributes": {"include.in.token.scope": "false"},
+      "protocolMappers": [
+        {
+          "name": "fdiq-api-audience",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-audience-mapper",
+          "consentRequired": false,
+          "config": {
+            "included.client.audience": "fdiq-api",
+            "id.token.claim": "false",
+            "access.token.claim": "true",
+            "introspection.token.claim": "true"
+          }
+        }
+      ]
+    }
+  ],
+  "clients": [
+    {
+      "clientId": "fdiq-web",
+      "name": "FDIQ Web",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "fdiq-web-local-secret",
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": false,
+      "redirectUris": ["http://localhost:3000/*", "http://localhost:3002/*"],
+      "webOrigins": ["http://localhost:3000", "http://localhost:3002"],
+      "protocol": "openid-connect",
+      "defaultClientScopes": ["web-origins", "acr", "roles", "profile", "email", "fdiq-api"],
+      "attributes": {"post.logout.redirect.uris": "http://localhost:3000/*##http://localhost:3002/*"}
+    }
+  ],
+  "users": [
+    {"username":"customer","email":"customer@fdiq.local","firstName":"Casey","lastName":"Customer","enabled":true,"emailVerified":true,"credentials":[{"type":"password","value":"Customer123!","temporary":false}],"realmRoles":["customer"]},
+    {"username":"fde","email":"fde@fdiq.local","firstName":"Frankie","lastName":"Engineer","enabled":true,"emailVerified":true,"credentials":[{"type":"password","value":"Fde123456!","temporary":false}],"realmRoles":["fde"]},
+    {"username":"expert","email":"expert@fdiq.local","firstName":"Elliot","lastName":"Expert","enabled":true,"emailVerified":true,"credentials":[{"type":"password","value":"Expert123!","temporary":false}],"realmRoles":["expert"]},
+    {"username":"admin","email":"admin@fdiq.local","firstName":"Avery","lastName":"Admin","enabled":true,"emailVerified":true,"credentials":[{"type":"password","value":"Admin123456!","temporary":false}],"realmRoles":["admin"]}
+  ]
+}

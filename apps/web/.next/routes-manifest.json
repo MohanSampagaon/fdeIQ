@@ -1,0 +1,192 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/auth/[...nextauth]",
+      "regex": "^/api/auth/(.+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPnextauth": "nxtPnextauth"
+      },
+      "namedRegex": "^/api/auth/(?<nxtPnextauth>.+?)(?:/)?$"
+    },
+    {
+      "page": "/api/requirements/[orgId]/[requirementId]/attachments/[attachmentId]",
+      "regex": "^/api/requirements/([^/]+?)/([^/]+?)/attachments/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPorgId": "nxtPorgId",
+        "nxtPrequirementId": "nxtPrequirementId",
+        "nxtPattachmentId": "nxtPattachmentId"
+      },
+      "namedRegex": "^/api/requirements/(?<nxtPorgId>[^/]+?)/(?<nxtPrequirementId>[^/]+?)/attachments/(?<nxtPattachmentId>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/requirements/[orgId]/[requirementId]/next",
+      "regex": "^/api/requirements/([^/]+?)/([^/]+?)/next(?:/)?$",
+      "routeKeys": {
+        "nxtPorgId": "nxtPorgId",
+        "nxtPrequirementId": "nxtPrequirementId"
+      },
+      "namedRegex": "^/api/requirements/(?<nxtPorgId>[^/]+?)/(?<nxtPrequirementId>[^/]+?)/next(?:/)?$"
+    },
+    {
+      "page": "/api/verification-evidence/[userId]/[track]",
+      "regex": "^/api/verification\\-evidence/([^/]+?)/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPuserId": "nxtPuserId",
+        "nxtPtrack": "nxtPtrack"
+      },
+      "namedRegex": "^/api/verification\\-evidence/(?<nxtPuserId>[^/]+?)/(?<nxtPtrack>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/experts/requirements/[requirementId]",
+      "regex": "^/experts/requirements/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPrequirementId": "nxtPrequirementId"
+      },
+      "namedRegex": "^/experts/requirements/(?<nxtPrequirementId>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/invite/[token]",
+      "regex": "^/invite/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPtoken": "nxtPtoken"
+      },
+      "namedRegex": "^/invite/(?<nxtPtoken>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/requirements/[requirementId]",
+      "regex": "^/requirements/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPrequirementId": "nxtPrequirementId"
+      },
+      "namedRegex": "^/requirements/(?<nxtPrequirementId>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/workspace/[role]",
+      "regex": "^/workspace/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtProle": "nxtProle"
+      },
+      "namedRegex": "^/workspace/(?<nxtProle>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/admin/audit",
+      "regex": "^/admin/audit(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/audit(?:/)?$"
+    },
+    {
+      "page": "/admin/taxonomy",
+      "regex": "^/admin/taxonomy(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/taxonomy(?:/)?$"
+    },
+    {
+      "page": "/api/discovery/engineers",
+      "regex": "^/api/discovery/engineers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/discovery/engineers(?:/)?$"
+    },
+    {
+      "page": "/engineers",
+      "regex": "^/engineers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/engineers(?:/)?$"
+    },
+    {
+      "page": "/experts/requirements",
+      "regex": "^/experts/requirements(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/experts/requirements(?:/)?$"
+    },
+    {
+      "page": "/experts/verifications",
+      "regex": "^/experts/verifications(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/experts/verifications(?:/)?$"
+    },
+    {
+      "page": "/onboarding",
+      "regex": "^/onboarding(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/onboarding(?:/)?$"
+    },
+    {
+      "page": "/profile",
+      "regex": "^/profile(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/profile(?:/)?$"
+    },
+    {
+      "page": "/requirements",
+      "regex": "^/requirements(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/requirements(?:/)?$"
+    },
+    {
+      "page": "/settings",
+      "regex": "^/settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/settings(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

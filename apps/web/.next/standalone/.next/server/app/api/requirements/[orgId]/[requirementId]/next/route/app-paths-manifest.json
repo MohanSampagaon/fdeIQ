@@ -1,0 +1,3 @@
+{
+  "/api/requirements/[orgId]/[requirementId]/next/route": "app/api/requirements/[orgId]/[requirementId]/next/route.js"
+}

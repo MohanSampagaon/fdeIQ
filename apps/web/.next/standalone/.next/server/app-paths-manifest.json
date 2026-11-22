@@ -1,0 +1,23 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/audit/page": "app/admin/audit/page.js",
+  "/admin/taxonomy/page": "app/admin/taxonomy/page.js",
+  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/api/discovery/engineers/route": "app/api/discovery/engineers/route.js",
+  "/api/requirements/[orgId]/[requirementId]/attachments/[attachmentId]/route": "app/api/requirements/[orgId]/[requirementId]/attachments/[attachmentId]/route.js",
+  "/api/requirements/[orgId]/[requirementId]/next/route": "app/api/requirements/[orgId]/[requirementId]/next/route.js",
+  "/api/verification-evidence/[userId]/[track]/route": "app/api/verification-evidence/[userId]/[track]/route.js",
+  "/engineers/page": "app/engineers/page.js",
+  "/experts/requirements/[requirementId]/page": "app/experts/requirements/[requirementId]/page.js",
+  "/experts/requirements/page": "app/experts/requirements/page.js",
+  "/experts/verifications/page": "app/experts/verifications/page.js",
+  "/invite/[token]/page": "app/invite/[token]/page.js",
+  "/onboarding/page": "app/onboarding/page.js",
+  "/page": "app/page.js",
+  "/profile/page": "app/profile/page.js",
+  "/requirements/[requirementId]/page": "app/requirements/[requirementId]/page.js",
+  "/requirements/page": "app/requirements/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/workspace/[role]/page": "app/workspace/[role]/page.js"
+}
